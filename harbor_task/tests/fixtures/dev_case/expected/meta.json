@@ -1,0 +1,56 @@
+{
+  "preset": "dev",
+  "seed": 18707,
+  "licenses_requested": 900,
+  "license_rows": 1106,
+  "rejects": 175,
+  "ledger": {
+    "events_total": 2601,
+    "events_accepted": 2432,
+    "events_rejected": 165,
+    "events_after_as_of": 4,
+    "snapshot_rows_total": 1058,
+    "snapshot_rows_valid": 1048,
+    "snapshot_rows_rejected": 10,
+    "replay_licenses": 1106
+  },
+  "counts": {
+    "matched": 945,
+    "status_mismatch": 82,
+    "field_mismatch": 12,
+    "snapshot_missing_event": 9,
+    "event_missing_snapshot": 67,
+    "total_compared": 1115
+  },
+  "reason_counts": {
+    "illegal_transition": 41,
+    "renew_beyond_grace": 93,
+    "missing_field": 7,
+    "invalid_holder_id": 3,
+    "invalid_change_field": 4,
+    "license_no_prefix_mismatch": 2,
+    "unknown_event_type": 2,
+    "malformed_record": 1,
+    "invalid_datetime": 4,
+    "license_not_found": 3,
+    "no_applicable_type_version": 3,
+    "duplicate_event_id": 2,
+    "invalid_date": 2,
+    "cancelled_number_reuse": 1,
+    "unknown_license_type": 2,
+    "invalid_license_no": 1,
+    "invalid_status": 1,
+    "duplicate_snapshot_row": 2,
+    "invalid_field_value": 1
+  },
+  "status_counts": {
+    "expired": 463,
+    "superseded": 193,
+    "active": 377,
+    "cancelled": 51,
+    "expiring_soon": 19,
+    "suspended": 3
+  },
+  "snapshot_rows": 1058,
+  "files": null
+}

@@ -1,0 +1,74 @@
+{
+  "task": "18706-daas-esignature-license-shared-ledger",
+  "audited_at_utc": "2026-12-30T01:39:05Z",
+  "items": [
+    {
+      "id": "AU1",
+      "name": "solution uses no network / no verifier references / no dataset-name branching / no credentials",
+      "status": "PASS",
+      "evidence": "0 hits across solution/ (10 files)"
+    },
+    {
+      "id": "AU2",
+      "name": "instruction.md does not leak verifier ids, oracle files or /tests paths",
+      "status": "PASS",
+      "evidence": "0 hits in instruction.md"
+    },
+    {
+      "id": "AU3",
+      "name": "environment/ ships no hidden fixture, no expected/ and no oracle script",
+      "status": "PASS",
+      "evidence": "0 leaky paths in environment/"
+    },
+    {
+      "id": "AU4",
+      "name": "environment/app/pipeline is the broken legacy start, not the reference solution",
+      "status": "PASS",
+      "evidence": {
+        "env_pipeline_files": 3,
+        "identical_to_solution": []
+      }
+    },
+    {
+      "id": "AU5",
+      "name": "verifier compares live CLI output against oracle-produced expected/ on 3 datasets",
+      "status": "PASS",
+      "evidence": {
+        "expected_mentions": 22,
+        "dataset_mentions": 44,
+        "check_count": 94
+      }
+    },
+    {
+      "id": "AU6",
+      "name": "verifier never imports solver code; it runs the CLI as a subprocess",
+      "status": "PASS",
+      "evidence": "0 pipeline imports; subprocess used"
+    },
+    {
+      "id": "AU7",
+      "name": "Dockerfile / app perform no network access or package installs",
+      "status": "PASS",
+      "evidence": "no pip/apt-get/curl/wget/npm token in environment/"
+    },
+    {
+      "id": "AU8",
+      "name": "reference solution imports only the Python standard library",
+      "status": "PASS",
+      "evidence": "all imports stdlib (checked against sys.stdlib_module_names)"
+    },
+    {
+      "id": "AU9",
+      "name": "no wall-clock / unseeded randomness / salted hash() in solution or verifier",
+      "status": "PASS",
+      "evidence": "0 hits"
+    },
+    {
+      "id": "AU10",
+      "name": "visible data comes with no answer key under environment/",
+      "status": "PASS",
+      "evidence": "0 expected/ files under environment/"
+    }
+  ],
+  "all_pass": true
+}

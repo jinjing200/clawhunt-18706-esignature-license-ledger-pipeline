@@ -1,0 +1,25 @@
+{
+  "mask_char": "#",
+  "rules": {
+    "holder_name": {
+      "op": "keep_first",
+      "keep": 1,
+      "tail": 1
+    },
+    "holder_id": {
+      "op": "keep_edges",
+      "prefix": 4,
+      "suffix": 1
+    },
+    "contact_phone": {
+      "op": "keep_edges",
+      "prefix": 3,
+      "suffix": 2
+    },
+    "contact_email": {
+      "op": "email_local",
+      "keep_local_first": 2,
+      "local_mask_len": 2
+    }
+  }
+}

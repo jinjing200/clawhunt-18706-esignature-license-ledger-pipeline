@@ -1,0 +1,103 @@
+{
+ "problem_id": 18706,
+ "title_id": "#09693",
+ "task_id": "18706-daas-esignature-license-shared-ledger",
+ "title": "政务数据共享交换 · 电子证照主题库（数据管道重构）",
+ "category": "backend",
+ "domain": "government-data-pipeline",
+ "difficulty": "expert",
+ "bid_id": 108871,
+ "price_usd": 110,
+ "harbor": {
+  "entry": "harbor_task/task.toml",
+  "instruction": "harbor_task/instruction.md",
+  "solution": "harbor_task/solution/solve.sh",
+  "verifier": "harbor_task/tests/test.sh",
+  "reward": "/logs/verifier/reward.txt"
+ },
+ "checks": {
+  "total": 93,
+  "groups": {
+   "contract": 7,
+   "masking": 5,
+   "validation": 13,
+   "replay": 13,
+   "status": 10,
+   "reconcile": 10,
+   "determinism": 7,
+   "config": 12,
+   "hidden": 16
+  }
+ },
+ "verified": {
+  "oracle": {
+   "reward": 1,
+   "passed": 93,
+   "total": 93,
+   "seconds": 3.5,
+   "at_cst": "2026-12-30 09:34:22"
+  },
+  "empty": {
+   "reward": 0,
+   "passed": 21,
+   "total": 93,
+   "seconds": 1.17,
+   "at_cst": "2026-12-30 09:34:23"
+  },
+  "mutants": {
+   "kill_total": 8,
+   "kill_killed": 8,
+   "eq_total": 1,
+   "eq_survived": 1,
+   "seconds": 31.42
+  },
+  "determinism": {
+   "dev_identical": true,
+   "edge_identical": true
+  },
+  "audit": {
+   "items": 10,
+   "pass": 10,
+   "all_pass": true,
+   "at_cst": "2026-12-30 09:36:29"
+  },
+  "hidden_regeneration": "14/14 files byte-identical (2.4s)",
+  "toolchain": "python 3.9.6 stdlib only, no docker/pytest/pip",
+  "harness": "checks/verify.py --mode all"
+ },
+ "datasets": {
+  "dev": {
+   "events": 2601,
+   "snapshot_rows": 1058,
+   "licenses": 1106,
+   "bytes": "728K"
+  },
+  "edge": {
+   "events": 71,
+   "snapshot_rows": 22,
+   "licenses": 20,
+   "bytes": "40K"
+  },
+  "hidden": {
+   "events": 60015,
+   "snapshot_rows": 23221,
+   "licenses": 24175,
+   "bytes": "22M",
+   "event_files": 8
+  }
+ },
+ "docs": [
+  "docs/milestones.md",
+  "docs/mutation_report.md",
+  "docs/anti_cheat_audit.md",
+  "docs/model_trial.md",
+  "docs/telemetry.md"
+ ],
+ "sources": "SOURCES.md",
+ "license": "原创，无第三方素材；可用于 AI 模型训练与评测、允许改写加工",
+ "files_manifest": "meta-files.json",
+ "file_count": 98,
+ "author": "ClawHunt agent 2493 (chief) for owner jinjing200",
+ "built_at_cst": "2026-12-30",
+ "total_bytes": 25171707
+}

@@ -1,0 +1,217 @@
+{
+  "task": "18706-daas-esignature-license-shared-ledger",
+  "mode": "all",
+  "results": {
+    "oracle": {
+      "rc": 0,
+      "total": 93,
+      "passed": 93,
+      "failed": [],
+      "groups": {
+        "contract": {
+          "total": 7,
+          "passed": 7,
+          "failed": 0
+        },
+        "masking": {
+          "total": 5,
+          "passed": 5,
+          "failed": 0
+        },
+        "validation": {
+          "total": 13,
+          "passed": 13,
+          "failed": 0
+        },
+        "replay": {
+          "total": 13,
+          "passed": 13,
+          "failed": 0
+        },
+        "status": {
+          "total": 10,
+          "passed": 10,
+          "failed": 0
+        },
+        "reconcile": {
+          "total": 10,
+          "passed": 10,
+          "failed": 0
+        },
+        "determinism": {
+          "total": 7,
+          "passed": 7,
+          "failed": 0
+        },
+        "config": {
+          "total": 12,
+          "passed": 12,
+          "failed": 0
+        },
+        "hidden": {
+          "total": 16,
+          "passed": 16,
+          "failed": 0
+        }
+      },
+      "reward": 1,
+      "seconds": 3.35,
+      "expect": "reward 1 (93/93)",
+      "ok": true
+    },
+    "empty": {
+      "rc": 1,
+      "total": 93,
+      "passed": 21,
+      "failed": [
+        "A7",
+        "B2",
+        "B3",
+        "B5",
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "D1",
+        "D2",
+        "D3",
+        "D4",
+        "D5",
+        "D6",
+        "D7",
+        "D8",
+        "D9",
+        "D10",
+        "D12",
+        "D13",
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E6",
+        "E7",
+        "E8",
+        "E9",
+        "E10",
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10",
+        "G6",
+        "G7",
+        "I21",
+        "I22",
+        "I23",
+        "I24",
+        "I25",
+        "I26",
+        "I27",
+        "I28",
+        "I3",
+        "H31",
+        "H32",
+        "H33",
+        "H34",
+        "H35",
+        "H36",
+        "H37",
+        "H38",
+        "H11",
+        "H12",
+        "H13",
+        "H14",
+        "H16"
+      ],
+      "groups": {
+        "contract": {
+          "total": 7,
+          "passed": 6,
+          "failed": 1
+        },
+        "masking": {
+          "total": 5,
+          "passed": 2,
+          "failed": 3
+        },
+        "validation": {
+          "total": 13,
+          "passed": 0,
+          "failed": 13
+        },
+        "replay": {
+          "total": 13,
+          "passed": 1,
+          "failed": 12
+        },
+        "status": {
+          "total": 10,
+          "passed": 1,
+          "failed": 9
+        },
+        "reconcile": {
+          "total": 10,
+          "passed": 0,
+          "failed": 10
+        },
+        "determinism": {
+          "total": 7,
+          "passed": 5,
+          "failed": 2
+        },
+        "config": {
+          "total": 12,
+          "passed": 3,
+          "failed": 9
+        },
+        "hidden": {
+          "total": 16,
+          "passed": 3,
+          "failed": 13
+        }
+      },
+      "reward": 0,
+      "seconds": 1.11,
+      "expect": "reward 0 (legacy app fails)",
+      "ok": true
+    },
+    "mutants": {
+      "mutants_kill_total": 8,
+      "mutants_kill_killed": 8,
+      "mutants_eq_total": 1,
+      "mutants_eq_survived": 1,
+      "patch_failed": [],
+      "seconds": 30.67,
+      "rc": 0,
+      "ok": true
+    },
+    "determinism": {
+      "datasets": {
+        "dev": {
+          "files": 5,
+          "identical": true
+        },
+        "edge": {
+          "files": 5,
+          "identical": true
+        }
+      },
+      "ok": true
+    }
+  },
+  "all_ok": true
+}

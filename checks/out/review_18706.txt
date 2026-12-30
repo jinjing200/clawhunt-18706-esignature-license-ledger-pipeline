@@ -1,0 +1,16 @@
+REVIEW|G01|FAIL|instruction.md 0 chars
+REVIEW|G02|FAIL|task.toml 0 chars
+REVIEW|G03|FAIL|Dockerfile 0 chars, net/install tokens=[]
+REVIEW|G04|FAIL|environment files=0
+REVIEW|G05|FAIL|solution/solve.sh
+REVIEW|06|FAIL|tests/test.sh
+REVIEW|G06b|FAIL|test.sh writes reward (reward token present=False)
+REVIEW|G07|PASS|verifier 40336 chars, pytest=False
+REVIEW|G07b|PASS|unique CHECK ids=77 groups={'contract': 7, 'masking': 5, 'validation': 13, 'replay': 13, 'status': 10, 'reconcile': 10, 'determinism': 7, 'config': 4, 'hidden': 8}
+REVIEW|G08|FAIL|checks/verify.py
+REVIEW|G15|FAIL|docs files=0 names=[] root_md=[]
+REVIEW|G11|PASS|env leak candidates=[]
+REVIEW|G12|PASS|hidden fixtures files=14
+REVIEW|ORACLE|FAIL|app=/Users/liujinjing/clawhunt/18706/harbor_task/solution/files {'total': 93, 'passed': 88, 'failed': 5, 'rc': 1, 'failed_ids': ['D5', 'D12', 'E7', 'E8', 'F4']}
+REVIEW|ORACLE_count|PASS|CHECK total=93
+REVIEW_SUMMARY|items=15|pass=5|fail=10|failed_ids=G01,G02,G03,G04,G05,06,G06b,G08,G15,ORACLE

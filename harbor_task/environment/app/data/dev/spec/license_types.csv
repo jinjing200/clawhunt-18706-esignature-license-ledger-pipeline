@@ -1,0 +1,7 @@
+type_code,type_name,version,effective_from,effective_to,holder_kind,number_prefix,number_length,valid_months,grace_days,reminder_days,holder_id_rule
+D1,营业执照,1,2015-01-01,2020-12-31,org,91,18,36,30,30,uscc
+D1,营业执照,2,2021-01-01,,org,91|92,18,60,60,60,uscc
+D2,食品许可证,1,2016-01-01,2022-12-31,org,91,18,24,30,30,uscc
+D2,食品许可证,2,2023-01-01,,org,91|92,18,36,60,45,uscc
+D3,教师执业证,1,2017-01-01,,person,JS,12,36,30,60,idcard
+D4,导游证,1,2018-01-01,,person,DY,12,24,0,30,idcard

@@ -1,0 +1,9 @@
+type_code,type_name,version,effective_from,effective_to,holder_kind,number_prefix,number_length,valid_months,grace_days,reminder_days,holder_id_rule
+C01,营业执照,1,2014-01-01,2019-12-31,org,91,18,36,30,45,uscc
+C01,营业执照,2,2020-01-01,2023-12-31,org,91,18,48,60,60,uscc
+C01,营业执照,3,2024-01-01,,org,91|92|93,18,60,90,90,uscc
+C02,食品经营许可证,1,2015-01-01,2021-12-31,org,91,18,24,30,30,uscc
+C02,食品经营许可证,2,2022-01-01,,org,91|92,18,36,60,60,uscc
+C03,医师执业证书,1,2016-01-01,2022-12-31,person,YS,12,36,30,60,idcard
+C03,医师执业证书,2,2023-01-01,,person,YS,15,48,90,90,idcard
+C04,特种作业操作证,1,2017-01-01,,person,TZ,14,24,0,30,idcard

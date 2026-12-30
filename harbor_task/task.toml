@@ -1,0 +1,30 @@
+# Harbor task definition — problem 18706 (#09693)
+version = "1.0"
+
+[metadata]
+task_id = "18706-daas-esignature-license-shared-ledger"
+title = "[客户代发] B4 数据管道重构·政务系统·专家·#09693 政务数据共享交换·电子证照主题库"
+category = "backend"
+domain = "government-data-pipeline"
+difficulty = "expert"
+source_problem = 18706
+source_bid = 108871
+tags = ["data-pipeline", "event-replay", "as-of", "reconciliation", "pii-masking", "harbor"]
+expert_time_estimate_hours = 6.0
+
+[verifier]
+timeout_sec = 900
+entry = "tests/test.sh"
+reward_txt = "/logs/verifier/reward.txt"
+reward_json = "/logs/verifier/reward.json"
+
+[agent]
+timeout_sec = 14400
+
+[environment]
+build_timeout_sec = 900
+cpus = 2
+memory_mb = 4096
+storage_mb = 8192
+docker_image = "python:3.11-slim"
+workdir = "/app"
