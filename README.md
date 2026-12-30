@@ -30,7 +30,7 @@ docs/
   anti_cheat_audit.md            # 10 项审计 + 残余风险
   model_trial.md                 # 盲测试做记录
   telemetry.md                   # 时间戳 / 等待 / 耗时 / 规模 / token 口径
-  runs/trial_20261230/           # 试做的原始目录与日志
+  runs/trial_20261230_r3/        # 完成的盲测试做原始目录、TRIAL.log、REPORT.md、GRADE_output.txt（r1/r2 停摆，留档）
 checks/
   verify.py                      # --mode oracle|empty|mutants|determinism|all
   mutation.py                    # 单点变异套件
@@ -55,7 +55,7 @@ python3 checks/audit.py                # 期望：AUDIT_SUMMARY|items=10|pass=10
 | 2. 参考解通过判分，空提交不通过 | 参考解 `solution/files/pipeline`（9 模块）在 edge/dev（换配置）/hidden 三套数据全过 93 条 CHECK；legacy 起始工程只过 21/93 | `python3 checks/verify.py --mode oracle` → `reward=1 checks=93/93`；`--mode empty` → `reward=0 checks=21/93`（`checks/out/verify_oracle.json`、`verify_empty.json`） |
 | 3. 测试经变异测试验证并附结果 | `checks/mutation.py` 8 个单点 kill 变异（spec×2、engine×2、replay×2、masking、reconcile）+ 1 个等价变异；报告 `docs/mutation_report.md` + `checks/out/mutation_result.json` | `python3 checks/mutation.py` → `summary: kill mutants 8/8 killed; equivalence mutants 1 survived`（31.42s） |
 | 4. 附里程碑拆解、依赖图、各里程碑检查点 | `docs/milestones.md`：mermaid 依赖图 M0→M1→M2→M3→M4→{M5,M6}；每个里程碑有产出文件、人天、检查点命令、期望输出与实测值；附 CHECK 组 → 里程碑映射 | 打开 `docs/milestones.md`；对应实测统计在 `checks/out/verify_oracle.json` 的 `groups` |
-| 5. 交付前完成一次模型试做与反作弊审计并附记录 | `docs/model_trial.md`（盲测：子代理只看 `instruction.md` + `environment/app`，不看 solution/tests，原始目录 `docs/runs/trial_20261230/`）；`docs/anti_cheat_audit.md` + `checks/out/audit_result.json`（10 项全 PASS） | `python3 checks/audit.py` → `AUDIT_SUMMARY|items=10|pass=10|all_pass=True`；试做评分见 `docs/model_trial.md` 的「判分结果」段 |
+| 5. 交付前完成一次模型试做与反作弊审计并附记录 | `docs/model_trial.md`（盲测：子代理只看 `instruction.md` + `environment/app`，不看 solution/tests；r3 完成，判分实测 **84/93 reward 0.0**，失分 I21/I23/I26/H31–H34/H36/H37；原始目录 `docs/runs/trial_20261230_r3/`）；`docs/anti_cheat_audit.md` + `checks/out/audit_result.json`（10 项全 PASS） | `python3 checks/audit.py` → `AUDIT_SUMMARY|items=10|pass=10|all_pass=True`；试做评分 84/93 见 `docs/model_trial.md` 的「记录（r3 实测）」段 |
 | 6. 附来源与授权说明 | `SOURCES.md`：全部数据由本包生成器合成，零第三方素材、零真实个人/企业信息；算法依据为公开国家标准（GB 32100-2015 统一社会信用代码、GB 11643 公民身份号码）文字描述自行实现 | 打开 `SOURCES.md`；机器核对：`python3 checks/audit.py` 的 AU8（只 import 标准库）、AU3/AU10（environment 不含答案） |
 
 另含客户附注要求的「时间戳 / 等待时长 / token 记录」：见 `docs/telemetry.md`（时间戳与耗时为实测；token 无平台口径可核验，已如实注明不编数字）。
